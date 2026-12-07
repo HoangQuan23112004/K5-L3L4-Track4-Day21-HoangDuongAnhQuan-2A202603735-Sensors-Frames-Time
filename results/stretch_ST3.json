@@ -1,0 +1,92 @@
+{
+  "true_K": {
+    "fx": 800.0,
+    "fy": 800.0,
+    "cx": 640.0,
+    "cy": 360.0,
+    "width": 1280,
+    "height": 720
+  },
+  "pixel_noise_std_px": 0.5,
+  "center_only": {
+    "n_trials": 12,
+    "n_views": 15,
+    "bbox_coverage_pct_mean": 6.3,
+    "reproj_rms_px_mean": 0.683,
+    "reproj_rms_px_std": 0.0087,
+    "f_abs_err_px_mean": 36.79,
+    "f_abs_err_px_median": 38.98,
+    "f_abs_err_px_max": 68.04,
+    "f_rel_err_pct_mean": 4.598,
+    "jacobian_cond_median": 542683.6,
+    "f_abs_err_trials_px": [
+      59.74,
+      37.65,
+      61.24,
+      68.04,
+      0.19,
+      40.83,
+      26.01,
+      40.32,
+      63.81,
+      18.1,
+      18.42,
+      7.08
+    ],
+    "rms_trials_px": [
+      0.691,
+      0.6882,
+      0.6927,
+      0.6706,
+      0.6905,
+      0.6711,
+      0.6974,
+      0.6764,
+      0.6824,
+      0.6728,
+      0.6799,
+      0.6827
+    ]
+  },
+  "full_coverage": {
+    "n_trials": 12,
+    "n_views": 15,
+    "bbox_coverage_pct_mean": 48.3,
+    "reproj_rms_px_mean": 0.6888,
+    "reproj_rms_px_std": 0.009,
+    "f_abs_err_px_mean": 4.64,
+    "f_abs_err_px_median": 3.83,
+    "f_abs_err_px_max": 11.89,
+    "f_rel_err_pct_mean": 0.579,
+    "jacobian_cond_median": 90208.9,
+    "f_abs_err_trials_px": [
+      11.89,
+      4.5,
+      7.82,
+      0.47,
+      3.15,
+      4.7,
+      0.94,
+      11.48,
+      1.54,
+      4.61,
+      1.37,
+      3.17
+    ],
+    "rms_trials_px": [
+      0.6923,
+      0.6916,
+      0.7016,
+      0.6797,
+      0.6767,
+      0.6782,
+      0.6956,
+      0.6905,
+      0.6848,
+      0.6963,
+      0.7017,
+      0.6762
+    ]
+  },
+  "f_error_ratio_center_over_full": 7.93
+}

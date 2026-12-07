@@ -1,0 +1,22 @@
+{
+  "mshv": "202603735",
+  "method": "Normalized cross-correlation & RMSE of wall-angle yaw-rate (LiDAR) vs odometry yaw-rate",
+  "rotation_window_s": [
+    15.85,
+    20.65
+  ],
+  "n_pairs_rotation": 48,
+  "tau_xcorr_ms": 89.5,
+  "max_corr": 0.994486,
+  "tau_rmse_ms": 89.5,
+  "min_rmse_deg_s": 4.1576,
+  "rmse_at_tau0_deg_s": 7.4175,
+  "tau_cp5_camera_ms": 87.25,
+  "diff_xcorr_minus_cp5_ms": 2.25,
+  "straight_window_s": [
+    5.6,
+    16.4
+  ],
+  "straight_max_corr": 0.263377,
+  "straight_tau_xcorr_ms": 226.5
+}
